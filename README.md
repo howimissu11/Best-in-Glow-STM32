@@ -11,3 +11,5 @@ The individual games live in `game_1/`, `game_2/`, and `game_3/`. Shared menu an
 ## Demonstration
 
 In the group demonstration, the segment from **07:00 to the end** shows the game I developed.
+
+[Watch from 07:00, where the demonstration of my game begins](https://youtu.be/XZq2lfc16AM?t=420).
